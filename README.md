@@ -7,6 +7,7 @@
 [![Version](https://img.shields.io/badge/Version-v1.1.0-e60000?style=for-the-badge)](https://foodset.teamcargo.me/)
 [![Live Website](https://img.shields.io/badge/Live%20Website-foodset.teamcargo.me-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white)](https://foodset.teamcargo.me/)
 [![Android APK](https://img.shields.io/badge/Android%20APK-Download%20Latest-22c55e?style=for-the-badge&logo=android&logoColor=white)](https://github.com/MSMAXPRO/FoodSet-Releases/releases/latest/download/FoodSet.apk)
+[![APK Downloads](https://img.shields.io/github/downloads/MSMAXPRO/FoodSet-Releases/total?style=for-the-badge&logo=android&logoColor=white&label=APK%20Downloads&color=e60000)](https://github.com/MSMAXPRO/FoodSet-Releases/releases)
 
 [![React](https://img.shields.io/badge/React-18.3-0ea5e9?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5.4-646cff?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
