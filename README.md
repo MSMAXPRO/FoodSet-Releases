@@ -11,7 +11,6 @@
 
 [![React](https://img.shields.io/badge/React-18.3-0ea5e9?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)
 [![Vite](https://img.shields.io/badge/Vite-5.4-646cff?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-[![Vercel](https://img.shields.io/badge/Hosted%20on-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://vercel.com/)
 [![Languages](https://img.shields.io/badge/Languages-English%20%7C%20%E0%A4%B9%E0%A4%BF%E0%A4%A8%E0%A5%8D%E0%A4%A6%E0%A5%80-7c3aed?style=for-the-badge)](#)
 
 [🌐 Open Web App](https://foodset.teamcargo.me/) • [📲 Download Android APK](https://github.com/MSMAXPRO/FoodSet-Releases/releases/latest/download/FoodSet.apk) • [📖 About](https://foodset.teamcargo.me/about) • [❓ Help](https://foodset.teamcargo.me/help) • [✉️ Contact](https://foodset.teamcargo.me/contact) • [🔒 Privacy](https://foodset.teamcargo.me/privacy)
@@ -88,8 +87,6 @@ After setup, you get a **Personalized Result Summary** with your daily calorie t
 | **Frontend** | React 18, Vite 5, CSS3 (Custom Properties, Light/Dark Themes) |
 | **Local Persistence** | Browser `localStorage` (Guest & theme state) |
 | **Notifications** | Browser `Notification` API |
-| **Contact Form** | `sendmail.teamcargo.me` with topic selection, star rating & honeypot |
-| **Hosting** | Vercel (with SPA rewrites & security headers) |
 
 ---
 
