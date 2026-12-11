@@ -72,7 +72,6 @@ After setup, you get a **Personalized Result Summary** with your daily calorie t
 
 ### 3. Using the Dashboard
 - **🏠 Home**: Shows **Your Target**, a **Daily Health Tip**, and **Today's Meals** (Breakfast, Mid-Morning, Lunch, Evening Snack, Dinner). You can **Swap** any dish in one tap, edit meal times, and enable browser **Meal Notifications**.
-- **🍽️ Meals**: Browse the full meal catalog with diet filters (`All`, `Vegetarian`, `Non-Vegetarian`, `Vegan`, `Eggetarian`) and toggle reminders per meal category.
 - **⚙️ Settings**: Switch between **English** and **हिन्दी (Hindi)** anytime, and manage the master **Notifications** toggle.
 - **👤 Profile**: View all 11 preferences, see your account email, **Save & Sync Account** (for Guest users—with an option to Keep or Replace data), **Update Profile & Goal**, **Log Out**, or **Delete Account**.
 
@@ -92,51 +91,6 @@ After setup, you get a **Personalized Result Summary** with your daily calorie t
 | **Notifications** | Browser `Notification` API |
 | **Contact Form** | `sendmail.teamcargo.me` with topic selection, star rating & honeypot |
 | **Hosting** | Vercel (with SPA rewrites & security headers) |
-
----
-
-## 📁 Project Structure
-
-```text
-FoodSet Website/
-├── public/                 # Static assets (app icon, etc.)
-├── src/
-│   ├── components/
-│   │   ├── IntroSlides.jsx # 4-step intro, auth screen & session handling
-│   │   └── WebAppFlow.jsx  # 11-step setup, Home, Meals, Settings & Profile
-│   ├── pages/
-│   │   ├── AboutPage.jsx   # About FoodSet
-│   │   ├── HelpPage.jsx    # Help & FAQ
-│   │   ├── ContactPage.jsx # Contact, feedback, bug report & rating form
-│   │   ├── PrivacyPage.jsx # Privacy Policy
-│   │   └── TermsPage.jsx   # Terms & Conditions
-│   ├── App.jsx             # Router, sidebar/mobile nav, theme toggle & ErrorBoundary
-│   ├── firebase.js         # Firebase App, Auth & Firestore setup
-│   ├── index.css           # Light/Dark theme tokens & responsive styles
-│   └── main.jsx            # React entry point
-├── index.html              # SEO, Open Graph, Twitter Card & JSON-LD schema
-├── package.json            # Dependencies & scripts
-├── vercel.json             # Vercel SPA rewrites & security/APK headers
-└── vite.config.js          # Vite configuration
-```
-
----
-
-## 💻 Local Development
-
-```powershell
-# 1. Install dependencies
-npm install
-
-# 2. Start the development server
-npm run dev
-
-# 3. Build for production
-npm run build
-
-# 4. Preview the production build
-npm run preview
-```
 
 ---
 
